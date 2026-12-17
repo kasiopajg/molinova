@@ -60,7 +60,7 @@
     "electron-builder": "26.15.3",
     "tsx": "^4.20.6",
     "typescript": "^5.9.2",
-    "vite": "^7.3.7",
+    "vite": "^7.3.8",
     "vitest": "^4.1.12"
   }
 }
